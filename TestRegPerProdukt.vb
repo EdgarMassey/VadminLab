@@ -1,9 +1,11 @@
 ﻿Imports System.Data.Common
 Imports System.Data.Odbc
+Imports System.Data.SqlClient
 Imports System.Net.Mime.MediaTypeNames
 Imports System.Net.Security
 Imports System.Reflection.Emit
 Imports System.Windows.Forms.VisualStyles.VisualStyleElement
+
 
 Public Class TestregPerProduktF
     Dim dbkontonr As String = ""
@@ -17,6 +19,9 @@ Public Class TestregPerProduktF
     Dim dummy As Integer
 
     Private Sub TestregPerProduktF_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Dim MySQLConnection As String
+        MySQLConnection = "DSN=" + odbcsourcer + "; Database=" + Labdatabasnamn + ";Uid=v2000;Pwd=" + odbclosen
+
         Dim rect As Rectangle = Screen.PrimaryScreen.WorkingArea
         Me.Top = (rect.Height / 2) - (Me.Height / 2)
         Me.Left = (rect.Width / 2) - (Me.Width / 2)
@@ -121,7 +126,7 @@ Public Class TestregPerProduktF
     End Sub
 
     Private Sub Huvud_Click(sender As Object, e As EventArgs) Handles Huvud.Click
-
+        UppdateraLabtesterPerProdukt("Färg")
     End Sub
     Sub gettester()
         Dim results As DataTable = GetLabtesterByProvnamn(TestnamnCB.Text)
@@ -427,6 +432,8 @@ slut:
         myCmd = New OdbcCommand(mySQL, cn)
         myCmd.ExecuteNonQuery()
         cn.Close()
+
+        UppdateraLabtesterPerProdukt(TestnamnCB.Text)
         HamptaStdTester()
     End Sub
 
@@ -750,7 +757,31 @@ slut:
 
     End Sub
 
-    Private Sub DataGridView2_BindingContextChanged(sender As Object, e As EventArgs) Handles DataGridView2.BindingContextChanged
 
-    End Sub
+    Private Function UppdateraLabtesterPerProdukt(provnamn As String) As Integer
+        Dim connStr As String =
+        "DSN=" & odbcsourcer &
+        ";Database=" & Labdatabasnamn &
+        ";Uid=v2000;Pwd=" & odbclosen
+
+        Dim sql As String =
+        "UPDATE p " &
+        "SET Metod = r.Metod, " &
+        "    Maxvarde = r.Maxvarde, " &
+        "    Minvarde = r.Minvarde, " &
+        "    Enhet = r.Enhet, " &
+        "    Provkropp = r.Provkropp " &
+        "FROM LabtesterPerProdukt AS p " &
+        "INNER JOIN LabtestRegNy AS r ON p.Provnamn = r.Provnamn " &
+        "WHERE r.Provnamn = ?"
+
+        Using cn As New OdbcConnection(connStr)
+            Using cmd As New OdbcCommand(sql, cn)
+                cmd.Parameters.Add("Provnamn", OdbcType.NVarChar).Value = provnamn
+                cn.Open()
+                Return cmd.ExecuteNonQuery()
+            End Using
+        End Using
+    End Function
+
 End Class

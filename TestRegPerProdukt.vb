@@ -64,6 +64,13 @@ Public Class TestregPerProduktF
         DataGridView1.Columns(6).HeaderText = "Maxvärde"
         DataGridView1.Columns(7).HeaderText = "Minvärde"
         DataGridView1.Columns("Annaninfo").Width = 280
+        MetodTB.Enabled = False
+        EnhetTB.Enabled = False
+        MaxvärdeTB.Enabled = False
+        MinvärdeTB.Enabled = False
+        ProvkroppTB.Enabled = False
+
+
         AvslutaK.Select()
     End Sub
 
@@ -337,11 +344,11 @@ slut:
         varden = varden + "'" + kommatillpunkt(TestnamnCB.Text) + "', "
         falt = falt + "Metod, "
         varden = varden + "'" + kommatillpunkt(MetodTB.Text) + "', "
-        falt = falt + "Maxvärde,"
+        falt = falt + "Maxvarde,"
         varden = varden + "'" + kommatillpunkt(MaxvärdeTB.Text) + "', "
         falt = falt + "Enhet,"
         varden = varden + "'" + kommatillpunkt(EnhetTB.Text) + "', "
-        falt = falt + "Minvärde, "
+        falt = falt + "Minvarde, "
         varden = varden + "'" + kommatillpunkt(MinvärdeTB.Text) + "', "
         falt = falt + "ProvKropp, "
         varden = varden + "'" + kommatillpunkt(ProvkroppTB.Text) + "', "
@@ -356,7 +363,7 @@ slut:
         myCmd.ExecuteNonQuery()
         cn.Close()
 
-        DataGridView1.DataSource.Table.Rows.Clear()
+        ' DataGridView1.DataSource.Table.Rows.Clear()
         DataGridView1.DataSource = CreateDataSet.Tables(0).DefaultView
     End Sub
 
@@ -589,6 +596,12 @@ slut:
             AddProduktB.Visible = True
             RaderaProduktB.Visible = True
             ProduktIDTB.Visible = True
+            MetodTB.Enabled = False
+            EnhetTB.Enabled = False
+            MaxvärdeTB.Enabled = False
+            MinvärdeTB.Enabled = False
+            ProvkroppTB.Enabled = False
+
             HanteraB.Text = "Till STD testregistret"
         Else
             SparaSTDTestB.Visible = True
@@ -605,6 +618,11 @@ slut:
             AddProduktB.Visible = False
             RaderaProduktB.Visible = False
             ProduktIDTB.Visible = False
+            MetodTB.Enabled = True
+            EnhetTB.Enabled = True
+            MaxvärdeTB.Enabled = True
+            MinvärdeTB.Enabled = True
+            ProvkroppTB.Enabled = True
             HanteraB.Text = "Till Produktprov registret"
         End If
     End Sub

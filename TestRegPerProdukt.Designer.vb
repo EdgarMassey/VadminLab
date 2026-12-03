@@ -217,13 +217,13 @@ Partial Class TestregPerProduktF
         '
         'InfogaB
         '
-        Me.InfogaB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.InfogaB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.InfogaB.ForeColor = System.Drawing.Color.Maroon
         Me.InfogaB.Location = New System.Drawing.Point(60, 331)
         Me.InfogaB.Name = "InfogaB"
-        Me.InfogaB.Size = New System.Drawing.Size(98, 25)
+        Me.InfogaB.Size = New System.Drawing.Size(134, 25)
         Me.InfogaB.TabIndex = 475
-        Me.InfogaB.Text = "Infoga"
+        Me.InfogaB.Text = "Infoga/Redigera"
         Me.InfogaB.UseVisualStyleBackColor = True
         '
         'ProduktIDL
@@ -248,6 +248,7 @@ Partial Class TestregPerProduktF
         Me.SparaB.TabIndex = 477
         Me.SparaB.Text = "Spara"
         Me.SparaB.UseVisualStyleBackColor = True
+        Me.SparaB.Visible = False
         '
         'MetodTB
         '

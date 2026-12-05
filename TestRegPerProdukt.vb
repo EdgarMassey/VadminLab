@@ -64,11 +64,13 @@ Public Class TestregPerProduktF
         DataGridView1.Columns(6).HeaderText = "Maxvärde"
         DataGridView1.Columns(7).HeaderText = "Minvärde"
         DataGridView1.Columns("Annaninfo").Width = 280
-        MetodTB.Enabled = False
-        EnhetTB.Enabled = False
-        MaxvärdeTB.Enabled = False
-        MinvärdeTB.Enabled = False
-        ProvkroppTB.Enabled = False
+        DataGridView1.Columns(9).Width = 0
+
+        'MetodTB.Enabled = False
+        'EnhetTB.Enabled = False
+        'MaxvärdeTB.Enabled = False
+        'MinvärdeTB.Enabled = False
+        'ProvkroppTB.Enabled = False
 
 
         AvslutaK.Select()
@@ -264,6 +266,7 @@ slut:
                 EnhetTB.Text = (nullhantering(tabel("Enhet"), "S"))
                 AnnanInfoTB.Text = (nullhantering(tabel("AnnanInfo"), "S"))
                 ProvkroppTB.Text = (nullhantering(tabel("ProvKropp"), "S"))
+                DokumentTB.Text = (nullhantering(tabel("Dokument"), "S"))
                 l = l + 1
             End While
 
@@ -348,6 +351,10 @@ slut:
         varden = varden + "'" + kommatillpunkt(MaxvärdeTB.Text) + "', "
         falt = falt + "Enhet,"
         varden = varden + "'" + kommatillpunkt(EnhetTB.Text) + "', "
+        falt = falt + "Historik, "
+        varden = varden + "'" + kommatillpunkt(HistorikTB.Text) + "', "
+        falt = falt + "Dokument, "
+        varden = varden + "'" + kommatillpunkt(DokumentTB.Text) + "', "
         falt = falt + "Minvarde, "
         varden = varden + "'" + kommatillpunkt(MinvärdeTB.Text) + "', "
         falt = falt + "ProvKropp, "
@@ -432,6 +439,9 @@ slut:
         varden = varden + "'" + kommatillpunkt(MinvärdeTB.Text) + "', "
         falt = falt + "ProvKropp, "
         varden = varden + "'" + kommatillpunkt(ProvkroppTB.Text) + "', "
+        falt = falt + "Dokument, "
+        varden = varden + "'" + kommatillpunkt(DokumentTB.Text) + "', "
+
         falt = falt + "Annaninfo "
         varden = varden + "'" + kommatillpunkt(AnnanInfoTB.Text) + "' "
 
@@ -440,7 +450,7 @@ slut:
         myCmd.ExecuteNonQuery()
         cn.Close()
 
-        UppdateraLabtesterPerProdukt(TestnamnCB.Text)
+        'UppdateraLabtesterPerProdukt(TestnamnCB.Text)
         HamptaStdTester()
     End Sub
 
@@ -531,6 +541,9 @@ slut:
         MinvärdeTB.Text = nullhantering(DataGridView1.Item(6, r2).Value, "S")
 
         AnnanInfoTB.Text = nullhantering(DataGridView1.Item(8, r2).Value, "S")
+        HistorikTB.Text = nullhantering(DataGridView1.Item(10, r2).Value, "S")
+        DokumentTB.Text = nullhantering(DataGridView1.Item(11, r2).Value, "S")
+
     End Sub
 
     Private Sub TabortB_Click(sender As Object, e As EventArgs) Handles TabortB.Click
@@ -596,12 +609,13 @@ slut:
             AddProduktB.Visible = True
             RaderaProduktB.Visible = True
             ProduktIDTB.Visible = True
-            MetodTB.Enabled = False
-            EnhetTB.Enabled = False
-            MaxvärdeTB.Enabled = False
-            MinvärdeTB.Enabled = False
-            ProvkroppTB.Enabled = False
-
+            MetodTB.Enabled = True
+            EnhetTB.Enabled = True
+            MaxvärdeTB.Enabled = True
+            MinvärdeTB.Enabled = True
+            ProvkroppTB.Enabled = True
+            HistorikTB.Visible = True
+            HistorikL.Visible = True
             HanteraB.Text = "Till STD testregistret"
         Else
             SparaSTDTestB.Visible = True
@@ -623,6 +637,9 @@ slut:
             MaxvärdeTB.Enabled = True
             MinvärdeTB.Enabled = True
             ProvkroppTB.Enabled = True
+            HistorikTB.Visible = False
+            Historikl.visible=false
+
             HanteraB.Text = "Till Produktprov registret"
         End If
     End Sub
@@ -638,6 +655,11 @@ slut:
         nolla()
         'DataGridView1.DataSource = CreateDataSet.Tables(0).DefaultView
     End Sub
+
+    Private Sub DokumentTB_TextChanged(sender As Object, e As EventArgs) Handles DokumentTB.TextChanged
+
+    End Sub
+
     Sub nolla()
         TestnamnCB.Text = "Välj test"
         EnhetTB.Text = ""
@@ -646,9 +668,8 @@ slut:
         MinvärdeTB.Text = ""
         AnnanInfoTB.Text = ""
         ProvkroppTB.Text = ""
-
-
-
+        HistorikTB.Text = ""
+        DokumentTB.Text = ""
 
         DataGridView1.DataSource = CreateDataSet.Tables(0).DefaultView
     End Sub
@@ -802,4 +823,26 @@ slut:
         End Using
     End Function
 
+    Private Sub DokumentTB_DoubleClick(sender As Object, e As EventArgs) Handles DokumentTB.DoubleClick
+        Dim fileName As String = DokumentTB.Text.Trim()
+
+        If String.IsNullOrWhiteSpace(fileName) Then Return
+
+        Dim filePath As String = System.IO.Path.Combine("F:\V2012LabDok", fileName)
+
+        If Not System.IO.File.Exists(filePath) Then
+            MessageBox.Show("File not found: " & filePath)
+            Return
+        End If
+
+        Try
+            System.Diagnostics.Process.Start(
+                New System.Diagnostics.ProcessStartInfo With {
+                    .FileName = filePath,
+                    .UseShellExecute = True
+                })
+        Catch ex As System.ComponentModel.Win32Exception
+            MessageBox.Show("Could not open the file: " & ex.Message)
+        End Try
+    End Sub
 End Class

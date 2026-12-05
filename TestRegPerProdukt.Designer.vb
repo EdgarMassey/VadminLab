@@ -61,6 +61,11 @@ Partial Class TestregPerProduktF
         Me.MoveUPBtn = New System.Windows.Forms.Button()
         Me.MoveDownBtn = New System.Windows.Forms.Button()
         Me.HanteraB = New System.Windows.Forms.Button()
+        Me.Dokumentl = New System.Windows.Forms.Label()
+        Me.DokumentTB = New System.Windows.Forms.TextBox()
+        Me.HistorikL = New System.Windows.Forms.Label()
+        Me.HistorikTB = New System.Windows.Forms.TextBox()
+        Me.Label7 = New System.Windows.Forms.Label()
         Me.Ver.SuspendLayout()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.DataGridView2, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -160,10 +165,10 @@ Partial Class TestregPerProduktF
         'DataGridView1
         '
         Me.DataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.DataGridView1.Location = New System.Drawing.Point(37, 374)
+        Me.DataGridView1.Location = New System.Drawing.Point(37, 415)
         Me.DataGridView1.Name = "DataGridView1"
         Me.DataGridView1.RowHeadersWidth = 51
-        Me.DataGridView1.Size = New System.Drawing.Size(965, 343)
+        Me.DataGridView1.Size = New System.Drawing.Size(965, 302)
         Me.DataGridView1.TabIndex = 324
         '
         'Label26
@@ -219,7 +224,7 @@ Partial Class TestregPerProduktF
         '
         Me.InfogaB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.InfogaB.ForeColor = System.Drawing.Color.Maroon
-        Me.InfogaB.Location = New System.Drawing.Point(60, 331)
+        Me.InfogaB.Location = New System.Drawing.Point(60, 384)
         Me.InfogaB.Name = "InfogaB"
         Me.InfogaB.Size = New System.Drawing.Size(134, 25)
         Me.InfogaB.TabIndex = 475
@@ -272,7 +277,7 @@ Partial Class TestregPerProduktF
         '
         Me.Label2.AutoSize = True
         Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(83, 119)
+        Me.Label2.Location = New System.Drawing.Point(83, 116)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(45, 17)
         Me.Label2.TabIndex = 481
@@ -281,7 +286,7 @@ Partial Class TestregPerProduktF
         'EnhetTB
         '
         Me.EnhetTB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.EnhetTB.Location = New System.Drawing.Point(127, 119)
+        Me.EnhetTB.Location = New System.Drawing.Point(127, 116)
         Me.EnhetTB.Name = "EnhetTB"
         Me.EnhetTB.Size = New System.Drawing.Size(92, 22)
         Me.EnhetTB.TabIndex = 480
@@ -290,7 +295,7 @@ Partial Class TestregPerProduktF
         '
         Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.Location = New System.Drawing.Point(57, 181)
+        Me.Label3.Location = New System.Drawing.Point(59, 173)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(66, 17)
         Me.Label3.TabIndex = 485
@@ -299,7 +304,7 @@ Partial Class TestregPerProduktF
         'MinvärdeTB
         '
         Me.MinvärdeTB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.MinvärdeTB.Location = New System.Drawing.Point(127, 178)
+        Me.MinvärdeTB.Location = New System.Drawing.Point(127, 170)
         Me.MinvärdeTB.Name = "MinvärdeTB"
         Me.MinvärdeTB.Size = New System.Drawing.Size(92, 22)
         Me.MinvärdeTB.TabIndex = 484
@@ -308,7 +313,7 @@ Partial Class TestregPerProduktF
         '
         Me.Label4.AutoSize = True
         Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.Location = New System.Drawing.Point(52, 147)
+        Me.Label4.Location = New System.Drawing.Point(52, 142)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(69, 17)
         Me.Label4.TabIndex = 483
@@ -317,7 +322,7 @@ Partial Class TestregPerProduktF
         'MaxvärdeTB
         '
         Me.MaxvärdeTB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.MaxvärdeTB.Location = New System.Drawing.Point(127, 147)
+        Me.MaxvärdeTB.Location = New System.Drawing.Point(127, 142)
         Me.MaxvärdeTB.Name = "MaxvärdeTB"
         Me.MaxvärdeTB.Size = New System.Drawing.Size(92, 22)
         Me.MaxvärdeTB.TabIndex = 482
@@ -326,7 +331,7 @@ Partial Class TestregPerProduktF
         '
         Me.Label5.AutoSize = True
         Me.Label5.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.Location = New System.Drawing.Point(45, 251)
+        Me.Label5.Location = New System.Drawing.Point(45, 278)
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(76, 17)
         Me.Label5.TabIndex = 486
@@ -334,7 +339,7 @@ Partial Class TestregPerProduktF
         '
         'AnnanInfoTB
         '
-        Me.AnnanInfoTB.Location = New System.Drawing.Point(127, 251)
+        Me.AnnanInfoTB.Location = New System.Drawing.Point(127, 278)
         Me.AnnanInfoTB.Multiline = True
         Me.AnnanInfoTB.Name = "AnnanInfoTB"
         Me.AnnanInfoTB.ScrollBars = System.Windows.Forms.ScrollBars.Vertical
@@ -396,7 +401,7 @@ Partial Class TestregPerProduktF
         '
         Me.TabortB.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TabortB.ForeColor = System.Drawing.Color.Maroon
-        Me.TabortB.Location = New System.Drawing.Point(389, 331)
+        Me.TabortB.Location = New System.Drawing.Point(389, 384)
         Me.TabortB.Name = "TabortB"
         Me.TabortB.Size = New System.Drawing.Size(98, 25)
         Me.TabortB.TabIndex = 493
@@ -407,7 +412,7 @@ Partial Class TestregPerProduktF
         '
         Me.ProvkroppL.AutoSize = True
         Me.ProvkroppL.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ProvkroppL.Location = New System.Drawing.Point(52, 216)
+        Me.ProvkroppL.Location = New System.Drawing.Point(52, 202)
         Me.ProvkroppL.Name = "ProvkroppL"
         Me.ProvkroppL.Size = New System.Drawing.Size(73, 17)
         Me.ProvkroppL.TabIndex = 495
@@ -416,7 +421,7 @@ Partial Class TestregPerProduktF
         'ProvkroppTB
         '
         Me.ProvkroppTB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.ProvkroppTB.Location = New System.Drawing.Point(127, 213)
+        Me.ProvkroppTB.Location = New System.Drawing.Point(127, 199)
         Me.ProvkroppTB.Name = "ProvkroppTB"
         Me.ProvkroppTB.Size = New System.Drawing.Size(92, 22)
         Me.ProvkroppTB.TabIndex = 494
@@ -454,12 +459,63 @@ Partial Class TestregPerProduktF
         Me.HanteraB.Text = "Till STD testregistret"
         Me.HanteraB.UseVisualStyleBackColor = True
         '
+        'Dokumentl
+        '
+        Me.Dokumentl.AutoSize = True
+        Me.Dokumentl.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Dokumentl.Location = New System.Drawing.Point(52, 250)
+        Me.Dokumentl.Name = "Dokumentl"
+        Me.Dokumentl.Size = New System.Drawing.Size(72, 17)
+        Me.Dokumentl.TabIndex = 502
+        Me.Dokumentl.Text = "Dokument"
+        '
+        'DokumentTB
+        '
+        Me.DokumentTB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.DokumentTB.Location = New System.Drawing.Point(127, 250)
+        Me.DokumentTB.Name = "DokumentTB"
+        Me.DokumentTB.Size = New System.Drawing.Size(256, 22)
+        Me.DokumentTB.TabIndex = 501
+        '
+        'HistorikL
+        '
+        Me.HistorikL.AutoSize = True
+        Me.HistorikL.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.HistorikL.Location = New System.Drawing.Point(66, 224)
+        Me.HistorikL.Name = "HistorikL"
+        Me.HistorikL.Size = New System.Drawing.Size(55, 17)
+        Me.HistorikL.TabIndex = 500
+        Me.HistorikL.Text = "Historik"
+        '
+        'HistorikTB
+        '
+        Me.HistorikTB.Font = New System.Drawing.Font("Arial", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.HistorikTB.Location = New System.Drawing.Point(127, 224)
+        Me.HistorikTB.Name = "HistorikTB"
+        Me.HistorikTB.Size = New System.Drawing.Size(256, 22)
+        Me.HistorikTB.TabIndex = 499
+        '
+        'Label7
+        '
+        Me.Label7.AutoSize = True
+        Me.Label7.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label7.Location = New System.Drawing.Point(389, 255)
+        Me.Label7.Name = "Label7"
+        Me.Label7.Size = New System.Drawing.Size(119, 13)
+        Me.Label7.TabIndex = 503
+        Me.Label7.Text = "(dubbelklick för att visa)"
+        '
         'TestregPerProduktF
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.AutoSize = True
         Me.ClientSize = New System.Drawing.Size(1027, 816)
+        Me.Controls.Add(Me.Label7)
+        Me.Controls.Add(Me.Dokumentl)
+        Me.Controls.Add(Me.DokumentTB)
+        Me.Controls.Add(Me.HistorikL)
+        Me.Controls.Add(Me.HistorikTB)
         Me.Controls.Add(Me.HanteraB)
         Me.Controls.Add(Me.MoveDownBtn)
         Me.Controls.Add(Me.MoveUPBtn)
@@ -544,4 +600,9 @@ Partial Class TestregPerProduktF
     Friend WithEvents MoveUPBtn As Button
     Friend WithEvents MoveDownBtn As Button
     Friend WithEvents HanteraB As Button
+    Friend WithEvents Dokumentl As Label
+    Friend WithEvents DokumentTB As TextBox
+    Friend WithEvents HistorikL As Label
+    Friend WithEvents HistorikTB As TextBox
+    Friend WithEvents Label7 As Label
 End Class

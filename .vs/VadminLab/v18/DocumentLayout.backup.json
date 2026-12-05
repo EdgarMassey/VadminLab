@@ -7,12 +7,12 @@
       "RelativeMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|solutionrelative:foretag.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|C:\\Github\\VadminLab\\testregperprodukt.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|solutionrelative:testregperprodukt.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|C:\\Github\\VadminLab\\testregperprodukt.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|solutionrelative:testregperprodukt.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|C:\\Github\\VadminLab\\testregperprodukt.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|solutionrelative:testregperprodukt.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8E6E7D2F-4E1A-4C6D-9A37-5A2F9C8B1D44}|VadminLab.vbproj|C:\\Github\\VadminLab\\testreg.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
@@ -61,21 +61,6 @@
           "SelectedChildIndex": 9,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TestRegPerProdukt.vb",
-              "DocumentMoniker": "C:\\Github\\VadminLab\\TestRegPerProdukt.vb",
-              "RelativeDocumentMoniker": "TestRegPerProdukt.vb",
-              "ToolTip": "C:\\Github\\VadminLab\\TestRegPerProdukt.vb",
-              "RelativeToolTip": "TestRegPerProdukt.vb",
-              "ViewState": "AgIAAC8BAAAAAAAAAAAYwG0BAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-11-05T10:24:24.284Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
@@ -97,6 +82,20 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestRegPerProdukt.vb",
+              "DocumentMoniker": "C:\\Github\\VadminLab\\TestRegPerProdukt.vb",
+              "RelativeDocumentMoniker": "TestRegPerProdukt.vb",
+              "ToolTip": "C:\\Github\\VadminLab\\TestRegPerProdukt.vb",
+              "RelativeToolTip": "TestRegPerProdukt.vb",
+              "ViewState": "AgIAAGcCAAAAAAAAAAAIwHcCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-04T18:42:57.905Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
               "Title": "TestReg.vb",
               "DocumentMoniker": "C:\\Github\\VadminLab\\TestReg.vb",
@@ -110,7 +109,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "TestRegPerProdukt.vb [Design]",
               "DocumentMoniker": "C:\\Github\\VadminLab\\TestRegPerProdukt.vb",
               "RelativeDocumentMoniker": "TestRegPerProdukt.vb",
@@ -140,9 +139,9 @@
               "Title": "Foretag.vb",
               "DocumentMoniker": "C:\\Github\\VadminLab\\Foretag.vb",
               "RelativeDocumentMoniker": "Foretag.vb",
-              "ToolTip": "C:\\Github\\VadminLab\\Foretag.vb",
-              "RelativeToolTip": "Foretag.vb",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAywBsAAAAaAAAAAAAAAA==",
+              "ToolTip": "C:\\Github\\VadminLab\\Foretag.vb*",
+              "RelativeToolTip": "Foretag.vb*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAywBsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-10-10T15:41:57.163Z",
               "EditorCaption": "",
@@ -214,8 +213,8 @@
               "Title": "Foretag.vb [Design]",
               "DocumentMoniker": "C:\\Github\\VadminLab\\Foretag.vb",
               "RelativeDocumentMoniker": "Foretag.vb",
-              "ToolTip": "C:\\Github\\VadminLab\\Foretag.vb [Design]",
-              "RelativeToolTip": "Foretag.vb [Design]",
+              "ToolTip": "C:\\Github\\VadminLab\\Foretag.vb [Design]*",
+              "RelativeToolTip": "Foretag.vb [Design]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-10-10T15:41:50.504Z",
               "EditorCaption": " [Design]",

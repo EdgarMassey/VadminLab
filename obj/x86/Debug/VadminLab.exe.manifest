@@ -43,14 +43,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="VadminLab.exe" size="6597120">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="VadminLab.exe" size="6598144">
       <assemblyIdentity name="VadminLab" version="1.6.7.2" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>IVIa7XeI9O3QNt6sl9I3aOabhsYsGZMKBhUqst7JnBs=</dsig:DigestValue>
+        <dsig:DigestValue>BFJim6FRn55GN4LLVhqCHhTszdwvRcv3L9xImB6+Pk8=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

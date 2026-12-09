@@ -43,6 +43,7 @@ Public Class TestregPerProduktF
         TabortB.Visible = True
         ProduktIDL.Visible = True
         Label6.Visible = True
+        AnnanInfoTB.ReadOnly = True
         HanteraB.Text = "Till STD testregistret"
 
         DataGridView2.DataSource = CreateDataSet2.Tables(0).DefaultView
@@ -360,8 +361,10 @@ slut:
         falt = falt + "ProvKropp, "
         varden = varden + "'" + kommatillpunkt(ProvkroppTB.Text) + "', "
         falt = falt & "SortOrder, "
-
         varden = varden & newOrder.ToString() & ", "
+        falt = falt + "ProdSpecInfo, "
+        varden = varden + "'" + kommatillpunkt(ProdSpecInfoTB.Text) + "', "
+
         falt = falt + "Annaninfo "
         varden = varden + "'" + kommatillpunkt(AnnanInfoTB.Text) + "' "
 
@@ -543,7 +546,7 @@ slut:
         AnnanInfoTB.Text = nullhantering(DataGridView1.Item(8, r2).Value, "S")
         HistorikTB.Text = nullhantering(DataGridView1.Item(10, r2).Value, "S")
         DokumentTB.Text = nullhantering(DataGridView1.Item(11, r2).Value, "S")
-
+        ProdSpecInfoTB.Text = nullhantering(DataGridView1.Item(12, r2).Value, "S")
     End Sub
 
     Private Sub TabortB_Click(sender As Object, e As EventArgs) Handles TabortB.Click
@@ -553,7 +556,7 @@ slut:
 
 
             Dim cn As OdbcConnection, mySQL As String
-            Dim connStr As String 
+            Dim connStr As String
             connStr = "DSN=" + odbcsourcer + "; Database=" + Labdatabasnamn + ";Uid=v2000;Pwd=" + odbclosen
             cn = New OdbcConnection(connStr)
             cn.Open()
@@ -571,6 +574,7 @@ slut:
         Else
             Exit Sub
         End If
+        nolla()
     End Sub
 
     Function CountCharacter(value As String, ch As String) As Integer
@@ -616,6 +620,9 @@ slut:
             ProvkroppTB.Enabled = True
             HistorikTB.Visible = True
             HistorikL.Visible = True
+            ProdSpecInfoTB.Visible = True
+            ProdSpecL.Visible = True
+            AnnanInfoTB.ReadOnly = True
             HanteraB.Text = "Till STD testregistret"
         Else
             SparaSTDTestB.Visible = True
@@ -632,6 +639,10 @@ slut:
             AddProduktB.Visible = False
             RaderaProduktB.Visible = False
             ProduktIDTB.Visible = False
+            ProdSpecInfoTB.Visible = False
+            ProdSpecL.Visible = False
+
+            AnnanInfoTB.ReadOnly = False
             MetodTB.Enabled = True
             EnhetTB.Enabled = True
             MaxvärdeTB.Enabled = True
@@ -670,8 +681,12 @@ slut:
         ProvkroppTB.Text = ""
         HistorikTB.Text = ""
         DokumentTB.Text = ""
-
+        ProdSpecInfoTB.Text = ""
         DataGridView1.DataSource = CreateDataSet.Tables(0).DefaultView
+    End Sub
+
+    Private Sub Label6_Click(sender As Object, e As EventArgs) Handles Label6.Click
+
     End Sub
 
     Private Sub MoveSelectedRow(direction As Integer)

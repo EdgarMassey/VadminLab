@@ -79,6 +79,7 @@ Partial Class ProduktProvRegisterF
         Me.VardeTB = New System.Windows.Forms.TextBox()
         Me.Label7 = New System.Windows.Forms.Label()
         Me.SparaTestB = New System.Windows.Forms.Button()
+        Me.AnalystypL = New System.Windows.Forms.Label()
         Me.Ver.SuspendLayout()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.DataGridView2, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -641,11 +642,22 @@ Partial Class ProduktProvRegisterF
         Me.SparaTestB.Text = "Spara testvärde"
         Me.SparaTestB.UseVisualStyleBackColor = False
         '
+        'AnalystypL
+        '
+        Me.AnalystypL.AutoSize = True
+        Me.AnalystypL.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.AnalystypL.Location = New System.Drawing.Point(301, 75)
+        Me.AnalystypL.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.AnalystypL.Name = "AnalystypL"
+        Me.AnalystypL.Size = New System.Drawing.Size(0, 15)
+        Me.AnalystypL.TabIndex = 566
+        '
         'ProduktProvRegisterF
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(993, 762)
+        Me.Controls.Add(Me.AnalystypL)
         Me.Controls.Add(Me.SparaTestB)
         Me.Controls.Add(Me.Label7)
         Me.Controls.Add(Me.VardeTB)
@@ -767,4 +779,5 @@ Partial Class ProduktProvRegisterF
     Friend WithEvents VardeTB As TextBox
     Friend WithEvents Label7 As Label
     Private WithEvents SparaTestB As Button
+    Friend WithEvents AnalystypL As Label
 End Class

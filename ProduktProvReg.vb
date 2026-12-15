@@ -8,7 +8,7 @@ Public Class ProduktProvRegisterF
     Dim objCmd As New System.Data.Odbc.OdbcCommand
     Dim dtAdapter As New System.Data.Odbc.OdbcDataAdapter
     Dim ds As New DataSet, ds2 As New DataSet, ds3 As New DataSet
-
+    Dim analystyp As String
     Dim builder As OdbcCommandBuilder = New OdbcCommandBuilder(dtAdapter)
     Private Sub ProduktProvRegisterF_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Dim MySQLConnection As String
@@ -131,7 +131,12 @@ Public Class ProduktProvRegisterF
         mySQL = "INSERT INTO  ProduktProvRegister "
 
         falt = falt + "ProvID,"
-        varden = varden + "'" + getnummer("Next", "Nästa produktprovnr") + "',"
+        If analystyp = "Ny" Then
+            varden = varden + "'" + getnummer("Next", "Nästa produktprovnr") + "',"
+        Else
+            varden = varden + "'" + ProvIDTB.Text + "',"
+        End If
+
         falt = falt + "Regdatum, "
         varden = varden + "'" + kommatillpunkt(DatumTB.Text) + "', "
         falt = falt + "ProduktID, "
@@ -210,6 +215,7 @@ Public Class ProduktProvRegisterF
         ProvIDTB.Text = getnummer("Kolla", "Nästa produktprovnr")
         ProvstatusCB.Text = "Pågående"
         AnsvarigCB.Text = "Jonny"
+        analystyp = "Ny" : AnalystypL.Text = analystyp
         DataGridView3.DataSource = CreateDataSet3.Tables(0).DefaultView
         DataGridView3.Columns(0).Width = 0
         DataGridView3.Columns(1).Width = 150
@@ -284,6 +290,7 @@ Public Class ProduktProvRegisterF
     Private Sub DataGridView1_CellClick(sender As Object, e As DataGridViewCellEventArgs) Handles DataGridView1.CellClick
 
         Dim r2 As Integer, c2 As Integer
+        analystyp = "" : AnalystypL.Text = analystyp
         ' nolla()
         r2 = Me.DataGridView1.CurrentRow.Index
         c2 = DataGridView1.CurrentCell.ColumnIndex
@@ -299,6 +306,7 @@ Public Class ProduktProvRegisterF
         AnsvarigCB.Text = nullhantering(DataGridView1.Item(4, r2).Value, "S")
         SenastUppdateringTB.Text = nullhantering(DataGridView1.Item(5, r2).Value, "S")
         ProvstatusCB.Text = nullhantering(DataGridView1.Item(6, r2).Value, "S")
+
     End Sub
     Function getmatvarde(ByVal id As String, testnamn As String)
         'On Error Resume Next

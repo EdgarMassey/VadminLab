@@ -48,6 +48,7 @@ Partial Class LabstartF
         Me.Label3 = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
         Me.ProduktkoppladeTesterB = New System.Windows.Forms.Button()
+        Me.PlanneradeAnalyserB = New System.Windows.Forms.Button()
         Me.Ver.SuspendLayout()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
@@ -166,7 +167,7 @@ Partial Class LabstartF
         Me.POLbestB.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.POLbestB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.POLbestB.ForeColor = System.Drawing.Color.Maroon
-        Me.POLbestB.Location = New System.Drawing.Point(133, 167)
+        Me.POLbestB.Location = New System.Drawing.Point(133, 207)
         Me.POLbestB.Name = "POLbestB"
         Me.POLbestB.Size = New System.Drawing.Size(303, 25)
         Me.POLbestB.TabIndex = 374
@@ -179,7 +180,7 @@ Partial Class LabstartF
         Me.BatchreporterB.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.BatchreporterB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.BatchreporterB.ForeColor = System.Drawing.Color.Maroon
-        Me.BatchreporterB.Location = New System.Drawing.Point(133, 215)
+        Me.BatchreporterB.Location = New System.Drawing.Point(133, 255)
         Me.BatchreporterB.Name = "BatchreporterB"
         Me.BatchreporterB.Size = New System.Drawing.Size(303, 25)
         Me.BatchreporterB.TabIndex = 375
@@ -191,7 +192,7 @@ Partial Class LabstartF
         Me.SpecialrutinerB.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.SpecialrutinerB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.SpecialrutinerB.ForeColor = System.Drawing.Color.Maroon
-        Me.SpecialrutinerB.Location = New System.Drawing.Point(133, 346)
+        Me.SpecialrutinerB.Location = New System.Drawing.Point(133, 386)
         Me.SpecialrutinerB.Name = "SpecialrutinerB"
         Me.SpecialrutinerB.Size = New System.Drawing.Size(303, 25)
         Me.SpecialrutinerB.TabIndex = 376
@@ -205,7 +206,7 @@ Partial Class LabstartF
         Me.AnteckB.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.AnteckB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.AnteckB.ForeColor = System.Drawing.Color.Maroon
-        Me.AnteckB.Location = New System.Drawing.Point(133, 257)
+        Me.AnteckB.Location = New System.Drawing.Point(133, 297)
         Me.AnteckB.Name = "AnteckB"
         Me.AnteckB.Size = New System.Drawing.Size(303, 25)
         Me.AnteckB.TabIndex = 377
@@ -233,7 +234,7 @@ Partial Class LabstartF
         Me.BesokB.FlatStyle = System.Windows.Forms.FlatStyle.Popup
         Me.BesokB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.BesokB.ForeColor = System.Drawing.Color.Maroon
-        Me.BesokB.Location = New System.Drawing.Point(133, 298)
+        Me.BesokB.Location = New System.Drawing.Point(133, 338)
         Me.BesokB.Name = "BesokB"
         Me.BesokB.Size = New System.Drawing.Size(303, 25)
         Me.BesokB.TabIndex = 379
@@ -254,7 +255,7 @@ Partial Class LabstartF
         '
         Me.Label1.AutoSize = True
         Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 6.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(395, 183)
+        Me.Label1.Location = New System.Drawing.Point(395, 223)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(29, 9)
         Me.Label1.TabIndex = 496
@@ -264,7 +265,7 @@ Partial Class LabstartF
         '
         Me.Label2.AutoSize = True
         Me.Label2.Font = New System.Drawing.Font("Microsoft Sans Serif", 6.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(395, 231)
+        Me.Label2.Location = New System.Drawing.Point(395, 271)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(29, 9)
         Me.Label2.TabIndex = 497
@@ -274,7 +275,7 @@ Partial Class LabstartF
         '
         Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Microsoft Sans Serif", 6.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.Location = New System.Drawing.Point(395, 273)
+        Me.Label3.Location = New System.Drawing.Point(395, 313)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(29, 9)
         Me.Label3.TabIndex = 498
@@ -284,7 +285,7 @@ Partial Class LabstartF
         '
         Me.Label4.AutoSize = True
         Me.Label4.Font = New System.Drawing.Font("Microsoft Sans Serif", 6.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.Location = New System.Drawing.Point(395, 314)
+        Me.Label4.Location = New System.Drawing.Point(395, 354)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(29, 9)
         Me.Label4.TabIndex = 499
@@ -304,12 +305,27 @@ Partial Class LabstartF
         Me.ProduktkoppladeTesterB.UseMnemonic = False
         Me.ProduktkoppladeTesterB.UseVisualStyleBackColor = False
         '
+        'PlanneradeAnalyserB
+        '
+        Me.PlanneradeAnalyserB.BackColor = System.Drawing.Color.Cornsilk
+        Me.PlanneradeAnalyserB.FlatStyle = System.Windows.Forms.FlatStyle.Popup
+        Me.PlanneradeAnalyserB.Font = New System.Drawing.Font("Arial", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.PlanneradeAnalyserB.ForeColor = System.Drawing.Color.Maroon
+        Me.PlanneradeAnalyserB.Location = New System.Drawing.Point(133, 156)
+        Me.PlanneradeAnalyserB.Name = "PlanneradeAnalyserB"
+        Me.PlanneradeAnalyserB.Size = New System.Drawing.Size(303, 25)
+        Me.PlanneradeAnalyserB.TabIndex = 501
+        Me.PlanneradeAnalyserB.Text = "Plannerade analyser / resultat registrering"
+        Me.PlanneradeAnalyserB.UseMnemonic = False
+        Me.PlanneradeAnalyserB.UseVisualStyleBackColor = False
+        '
         'LabstartF
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.SystemColors.ControlLight
         Me.ClientSize = New System.Drawing.Size(620, 486)
+        Me.Controls.Add(Me.PlanneradeAnalyserB)
         Me.Controls.Add(Me.ProduktkoppladeTesterB)
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.Label3)
@@ -364,4 +380,5 @@ Partial Class LabstartF
     Friend WithEvents Label3 As Label
     Friend WithEvents Label4 As Label
     Friend WithEvents ProduktkoppladeTesterB As Button
+    Friend WithEvents PlanneradeAnalyserB As Button
 End Class

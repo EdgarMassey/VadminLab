@@ -97,6 +97,11 @@ Public Class LabstartF
     End Sub
 
     Private Sub Huvud_Click(sender As Object, e As EventArgs) Handles Huvud.Click
-        TestregPerProduktF.Show()
+
+    End Sub
+
+    Private Sub PlanneradeAnalyserB_Click(sender As Object, e As EventArgs) Handles PlanneradeAnalyserB.Click
+
+        ProduktProvRegisterF.Show()
     End Sub
 End Class

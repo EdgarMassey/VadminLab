@@ -37,6 +37,7 @@ Partial Class ProduktkoppladeTesterF
         Me.ProvmetodGrid = New System.Windows.Forms.DataGridView()
         Me.DataGridView1 = New System.Windows.Forms.DataGridView()
         Me.Ver.SuspendLayout()
+        CType(Me.ProvmetodGrid, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -203,6 +204,7 @@ Partial Class ProduktkoppladeTesterF
         Me.Text = "ProduktkoppladeTester"
         Me.Ver.ResumeLayout(False)
         Me.Ver.PerformLayout()
+        CType(Me.ProvmetodGrid, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
 

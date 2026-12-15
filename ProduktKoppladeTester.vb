@@ -244,6 +244,11 @@ Public Class ProduktkoppladeTesterF
             End If
         Next
     End Sub
+
+    Private Sub KlientIdl_Click(sender As Object, e As EventArgs) Handles KlientIdl.Click
+
+    End Sub
+
     Private Sub AddMainItemBT_Click(
     sender As Object,
     e As EventArgs

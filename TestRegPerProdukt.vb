@@ -136,7 +136,7 @@ Public Class TestregPerProduktF
     End Sub
 
     Private Sub Huvud_Click(sender As Object, e As EventArgs) Handles Huvud.Click
-        UppdateraLabtesterPerProdukt("Färg")
+
     End Sub
     Sub gettester()
         Dim results As DataTable = GetLabtesterByProvnamn(TestnamnCB.Text)
@@ -155,26 +155,7 @@ Public Class TestregPerProduktF
             Stdvarde2 = ""
         End If
     End Sub
-    Private Sub KundDokB_Click(sender As Object, e As EventArgs)
-        'Dim fd As OpenFileDialog = New OpenFileDialog()
-        'Dim strFileName As String = ""
-        'fd.Title = "Open File Dialog"
-        'fd.InitialDirectory = labmap
 
-        ''checkfor files
-        'fd.Filter = "All files (*.pdf)|*.pdf|All files (*.pdf)|*.pdf"
-        'fd.FilterIndex = 2
-        'fd.RestoreDirectory = True
-
-        'If fd.ShowDialog() = DialogResult.OK Then
-        '    strFileName = fd.FileName
-        '    strFileName = Strings.Right(strFileName, Len(strFileName) - 15)
-        '    strFileName = Strings.Left(strFileName, Len(strFileName) - 4)
-        '    InfoTB.Text = strFileName
-        '    ' System.Diagnostics.Process.Start(strFileName)
-        'End If
-
-    End Sub
 
     Private Sub Label5_Click(sender As Object, e As EventArgs)
 
@@ -542,11 +523,11 @@ slut:
         EnhetTB.Text = nullhantering(DataGridView1.Item(5, r2).Value, "S")
         MaxvärdeTB.Text = nullhantering(DataGridView1.Item(7, r2).Value, "S")
         MinvärdeTB.Text = nullhantering(DataGridView1.Item(6, r2).Value, "S")
-
         AnnanInfoTB.Text = nullhantering(DataGridView1.Item(8, r2).Value, "S")
         HistorikTB.Text = nullhantering(DataGridView1.Item(10, r2).Value, "S")
         DokumentTB.Text = nullhantering(DataGridView1.Item(11, r2).Value, "S")
         ProdSpecInfoTB.Text = nullhantering(DataGridView1.Item(12, r2).Value, "S")
+
     End Sub
 
     Private Sub TabortB_Click(sender As Object, e As EventArgs) Handles TabortB.Click
@@ -663,7 +644,7 @@ slut:
         ProduktIDL.Text = nullhantering(DataGridView2.Item(0, r2).Value, "S")
         'DataGridView1.DataSource.Table.Rows.Clear()
 
-        nolla()
+        nolla() '' fills table
         'DataGridView1.DataSource = CreateDataSet.Tables(0).DefaultView
     End Sub
 
@@ -687,6 +668,10 @@ slut:
 
     Private Sub Label6_Click(sender As Object, e As EventArgs) Handles Label6.Click
 
+    End Sub
+
+    Private Sub TillTestResultatRegistreringToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles TillTestResultatRegistreringToolStripMenuItem.Click
+        ProduktProvRegisterF.Show()
     End Sub
 
     Private Sub MoveSelectedRow(direction As Integer)
